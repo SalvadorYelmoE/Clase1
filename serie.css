@@ -1,0 +1,31 @@
+body {
+    text-align: center;
+    background-color: rgb(163, 175, 30);
+}
+h1{
+    color: rgb(40, 129, 5);
+}
+h2{
+    color: rgb(48, 47, 12);
+}
+p{
+    color: rgb(2, 70, 25);
+}
+#Historia {
+    color: rgb(0, 0, 0);
+}
+#Caracteristica {
+    color: rgb(202, 133, 3);
+}
+#like {
+    color: rgb(121, 3, 81);
+}
+#Historia1 {
+    color: rgb(7, 116, 150);
+}
+#Caracteristica1{
+    color: rgb(216, 47, 17);
+}
+#Historia1{
+    color: rgb(247, 247, 247);
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Index.css">
+    <title>Inicio</title>
+</head>
+<body>
+    <h1>Inicio de Sesion</h1>
+    <label for="username">Usuario:</label><br>
+    <input type="text" id="username"><br><br>
+
+    <label for="password">Contraseña:</label><br>
+    <input type="password" id="password"><br><br>
+
+    <label for="Numero">Numero de Telefono:</label><br>
+    <input type="Numero" id="Numero"><br><br>
+
+
+    <button onclick="login()">entrar</button>
+
+    <p id="errorMsg" style="color: crimson; display:none;">
+        Usuario o contraseña Incorrecta 
+    </p>
+      <script>
+        function login() {
+            const user = document.getElementById("username").value
+            const pass = document.getElementById("password").value
+            const num = document.getElementById("Numero").value
+
+            const errorMsg = document.getElementById("errorMsg");
+
+            if(user === "admin" && pass === "1234" && num === "4171 4261" ){
+                alert("Bienvenido " + user);
+                window.location.href = "pag2.html";
+            
+                 
+
+            } else {
+                alert(" Usuario o contraseya Incorrecto " );
+                errorMsg.style.display = "block";
+            }
+        }
+      </script>
+</body>
+</html>
